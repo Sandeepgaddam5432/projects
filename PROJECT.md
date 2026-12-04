@@ -5,6 +5,9 @@ the same artifact `@vscode/test-web` uses) as a 100% static site. There is no Re
 of the UI: the workbench (`out/vs/workbench/workbench.web.main.internal.js`), codicons, Command Palette,
 Settings, Keybindings, split editors, tabs and the terminal panel are all VS Code's own code.
 
+**Live:** https://sandeepdev.work.gd/projects/ — built and deployed by `.github/workflows/pages.yml`
+(`main` → GitHub Pages). All asset URLs are relative, so the site works under any path prefix.
+
 ## How it works
 
 | Piece | Location |
